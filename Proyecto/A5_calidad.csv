@@ -1,0 +1,6 @@
+﻿control,poblacion,registros_evaluados,registros_con_incidencia,porcentaje
+SKU duplicado,Productos,50,0,0.00
+Categoria ausente,Productos,50,0,0.00
+Total de pedido que no concilia,Pedidos,30,0,0.00
+Stock negativo,Productos,50,0,0.00
+Stock que no concilia con movimientos,Productos con movimientos,50,0,0.00
